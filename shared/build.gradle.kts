@@ -114,8 +114,8 @@ kotlin {
             implementation(npm("fflate", "0.8.3"))
         }
         androidMain.dependencies {
-            implementation("androidx.activity:activity-compose:1.13.0")
-            implementation("androidx.core:core-ktx:1.19.1")
+            implementation("androidx.activity:activity-compose:1.13.1")
+            implementation("androidx.core:core-ktx:1.20.0")
         }
         commonTest.dependencies {
             implementation(kotlin("test"))
